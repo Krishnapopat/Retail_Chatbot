@@ -13,7 +13,7 @@ app = FastAPI()
 conversation_history = []  # Store past messages
 general_retail_history = []  # Store general retail queries
 # Mistral API Config
-MISTRAL_API_KEY = "GYwJTYKBFZJM2XfpJakDvgTWOkEj1iOd"
+MISTRAL_API_KEY = "YOUR MISTRAL API KEY"
 MISTRAL_API_URL = "https://api.mistral.ai/v1/chat/completions"
 
 # Caching: Store recent SQL queries to reduce API calls
