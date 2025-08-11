@@ -1,0 +1,91 @@
+# Test Cases for Different Query Types
+
+## 1. Basic Product Queries
+test_cases_basic = [
+    "Show me all sunglasses",
+    "What books do you have?",
+    "Do you have any sneakers?",
+    "Show me products from China",
+    "What items are made of metal?"
+]
+
+## 2. Price-Related Queries
+test_cases_price = [
+    "What's the price of sunglasses?",
+    "Show me items under $500",
+    "What are your most expensive products?",
+    "Are there any discounted books?",
+    "What's the cheapest sneaker available?"
+]
+
+## 3. Complex Product Queries
+test_cases_complex = [
+    "Show me Samsung products with rating above 4",
+    "What electronics do you have in stock with more than 50 reviews?",
+    "Find items from China with discount more than 15%",
+    "Show me products made of metal with price below $1000",
+    "What clothing items have the highest rating?"
+]
+
+## 4. Stock and Availability
+test_cases_stock = [
+    "What's the availability of sunglasses?",
+    "Which products are low in stock?",
+    "Do you have books in stock?",
+    "Show me items with stock more than 100",
+    "Which products are selling out soon?"
+]
+
+## 5. Multi-Criteria Queries
+test_cases_multi = [
+    "Show me Samsung products from France",
+    "Find books with high ratings and good discount",
+    "What electronics are available in gold material?",
+    "Show me clothing items from India with stock above 400",
+    "Find products with 4+ rating and price under $600"
+]
+
+## 6. General Retail Queries
+test_cases_general = [
+    "How can I purchase items?",
+    "What's your return policy?",
+    "Do you offer international shipping?",
+    "What payment methods do you accept?",
+    "How long does delivery take?"
+]
+
+## 7. Conversational Queries
+test_cases_conversational = [
+    "I'm looking for a gift for my friend who likes electronics",
+    "Can you recommend something in the mid-price range?",
+    "I need something durable and high-quality",
+    "What's trending in your store right now?",
+    "I'm not sure what to buy, can you help?"
+]
+
+## 8. Edge Cases
+test_cases_edge = [
+    "",  # Empty query
+    "xyz123",  # Random text
+    "SELECT * FROM products",  # Direct SQL
+    "😊 👍",  # Emojis
+    "Show me everything!!!"  # Overenthusiastic query
+]
+
+## 9. Follow-up Queries
+test_cases_followup = [
+    "Tell me more about that one",
+    "Is it available in other colors?",
+    "What about the warranty?",
+    "Can you show me something similar but cheaper?",
+    "How does it compare to other brands?"
+]
+
+## 10. Category-Specific Queries
+test_cases_category = [
+    "What categories of products do you have?",
+    "Show me all electronics categories",
+    "What types of clothing do you sell?",
+    "Do you have any accessories?",
+    "What subcategories are available in books?"
+]
